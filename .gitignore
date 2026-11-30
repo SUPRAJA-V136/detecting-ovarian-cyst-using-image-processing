@@ -1,0 +1,17 @@
+# Byte-compiled / optimized / DLL files
+__pycache__/
+*.py[cod]
+*.pyo
+*.pyd
+
+# Virtual environment
+env/
+venv/
+
+# Runtime / generated
+web/static/images/chart.png
+.env
+.vscode/
+.idea/
+.DS_Store
+*.log

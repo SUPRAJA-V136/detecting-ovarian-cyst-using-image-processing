@@ -1,0 +1,165 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>PCOSense</title>
+    <style>
+        body {
+            font-family: Arial, sans-serif;
+            background-color: #f0f0f0;
+            margin: 0;
+            padding: 0;
+            background-image: url("https://i.postimg.cc/90wZgP2r/11.webp");
+            background-size: cover;
+            background-position: center;
+            overflow-y: auto;
+            height: 100vh;
+        }
+
+        .nav-bar {
+            display: flex;
+            position: fixed;
+            top: 0;
+            width: 100%;
+            padding: 10px 20px;
+            background-color: black;
+            align-items: center;
+            justify-content: space-between;
+            z-index: 999;
+            font-size: 17px;
+        }
+
+        .nav-bar ul {
+            list-style: none;
+            margin: 0;
+            padding: 0;
+            display: flex;
+			
+        }
+
+        .nav-bar li {
+            margin-right: 40px;
+			border: 2px solid #662D91;
+			padding:10px;
+        }
+
+        .nav-bar a {
+            text-decoration: none;
+            color: #e0cece;
+            transition: color 0.2s ease;
+			 padding: 10px 15px;
+        }
+
+        .nav-bar a:hover {
+            color: red;
+			
+			}
+
+        .logo {
+            margin-right: 60px;
+            margin-bottom: -10px;
+        }
+
+        .logo img {
+            width: 70px;
+            height: 70px;
+        }
+
+         .container {
+                width: 50%; /* Adjust width to fit content */
+                max-width: 700px; /* Set a max width to prevent overflow */
+                margin: auto; /* This centers the div horizontally */
+                position: absolute;
+                top: 50%;
+                left: 50%;
+                transform: translate(-50%, -50%); /* This centers the div */
+                background: rgba(0, 0, 0, 0.7); /* Semi-transparent background */
+                padding: 20px;
+                border-radius: 10px;
+                color: white;
+				margin-top:90px;
+        }
+
+        p {
+            text-align: justify;
+			line-height: 1.5;
+        }
+
+        h1 {
+            margin-bottom: 20px;
+			
+        }
+
+        .btn-primary {
+        display: flex;  /* Use flexbox */
+    justify-content: center;  /* Centers text inside */
+    align-items: center;  /* Align vertically */
+    width: fit-content; /* Make button fit the content */
+    margin: 20px auto; /* Center horizontally */
+    padding: 10px 20px;
+    background-color: #007bff;
+    color: white;
+    border: none;
+    border-radius: 5px;
+    cursor: pointer;
+    font-size: 16px;
+    text-decoration: none; /* Removes underline */
+        }
+
+        .btn-primary:hover {
+            background-color: #DC143C;
+            color: white;
+        }
+
+.contact-page {
+                height: 180px;
+            }
+    </style>
+</head>
+
+<body>
+    <div class="nav-bar">
+        <ul>
+            <li><a href="/">Home</a></li>
+            <li><a href="/predict">Detect PCOS</a></li>
+            <li><a href="/contact" >Contact</a></li>
+        </ul>
+        <div class="logo">
+            <p style="float:left;color:white;margin-right:10px;font-weight: bold;">PCOSense</p>
+			<img src="https://i.postimg.cc/Vkf5d9hn/1.png" alt="Logo">
+        </div>
+    </div>
+
+    <div class="container">
+        <h1 style="text-align:center">Welcome to PCOSense</h1>
+        <p>
+            Polycystic Ovary Syndrome or PCOS affects about 10% of women in Ireland and is a leading cause of infertility.  
+			It is a condition that is caused by being resistant to insulin – the hormone that controls blood sugar levels.  
+			In PCOS, insulin levels can get too high which causes a number of problems.
+        </p>
+        <p>
+            Women with PCOS may experience symptoms such as irregular or absent periods, acne, excessive hair growth, weight gain, and difficulty 
+			conceiving. PCOS is also linked to long-term health risks including type 2 diabetes, heart disease, and endometrial cancer.
+        </p>
+        <h2 style="text-align:center">POLYCYSTIC OVARY SYNDROME (PCOS)</h2>
+        <p>
+            Polycystic Ovary Syndrome (PCOS) is a common hormonal disorder that affects women of reproductive age. 
+			It occurs when the ovaries produce an abnormal amount of androgens (male hormones), leading to problems with ovulation, 
+			irregular menstrual cycles, and cyst formation in the ovaries.
+        </p>
+        <p>
+            While the exact cause of PCOS is unknown, risk factors include genetics, insulin resistance, and lifestyle. 
+			Early detection and lifestyle management such as healthy diet, regular exercise, and medical treatment can help reduce 
+			complications and improve quality of life.
+        </p>
+        <p style="text-align:center">
+            This application uses a Machine Learning Model to assist in detecting the presence of PCOS from medical data and ultrasound images, 
+			helping in early diagnosis and better healthcare decisions.
+        </p>
+            <a href="/predict" class="btn-primary">Start Prediction</a>
+    </div>
+
+
+</body>
+</html>
